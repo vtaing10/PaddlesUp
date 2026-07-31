@@ -16,10 +16,14 @@ It helps teams replace Excel sheets and group chats by centralizing attendance, 
 
 ## Tech Stack
 
-- Flutter (web + mobile)
-- Spring Boot
-- PostgreSQL
-- Firebase Cloud Messaging
+Frontend:      Flutter
+Mobile:        iOS + Android
+Desktop:       Flutter Web
+Backend:       Spring Boot
+Database:      PostgreSQL
+Notifications: Firebase Cloud Messaging
+Authentication: Spring Security
+Excel import:  Apache POI
 
 ## Goal
 
